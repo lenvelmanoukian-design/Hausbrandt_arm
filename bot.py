@@ -88,7 +88,7 @@ def get_summary():
 
 # ─── /start ───────────────────────────────────────────────────────────────────
 async def start(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
-    menu = """☕ *Hausbrandt Armenia CRM*
+    menu = r"""☕ *Hausbrandt Armenia CRM*
 
 Here's what I can do:
 
